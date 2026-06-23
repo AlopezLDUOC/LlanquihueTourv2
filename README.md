@@ -78,6 +78,20 @@ El sistema permite realizar búsquedas simples sobre la colección de empleados:
 
 ---
 
+## Instrucciones de ejecución
+Para ejecutar el proyecto siga estos pasos:
+
+1. Clonar este repositorio:
+   ```
+   git clone https://github.com/AlopezLDUOC/LlanquihueTourv2
+   ```
+2. Abrir el proyecto en NetBeans (proyecto Maven).
+3. Verificar que el archivo `empleados.csv` se encuentre en la raíz del proyecto, al mismo nivel que `pom.xml`.
+4. Ejecutar la clase principal `com.LlanquihueTourM.app.Main`.
+5. Usar el menú que aparece por consola para listar, buscar por RUT o buscar por nombre.
+
+---
+
 ## Ejecución
 La clase Main carga los empleados desde el archivo empleados.csv y presenta un menú por consola con las siguientes opciones:
 1. Listar todos los empleados.  
